@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om — Software Engineer</title>
+  <meta name="description" content="Full-stack software engineer specializing in React, Firebase, and GCP. Hackathon winner & builder of deeply technical products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-trail" class="cursor-trail"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo"><span class="mono">&lt;</span>om<span class="mono">/&gt;</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire me →</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="just bg.png" alt="" class="hero-bg-img" />
+      <div class="noise-overlay"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-label mono">[ Full-Stack Engineer · 2024 ]</p>
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line-inner">BUILD</span></span>
+          <span class="line-mask"><span class="line-inner stroke-text">SHIP</span></span>
+          <span class="line-mask"><span class="line-inner">SCALE.</span></span>
+        </h1>
+        <p class="hero-sub mono">React · Firebase · GCP · TypeScript</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary" id="hero-work-btn">View Work</a>
+          <a href="#contact" class="btn-ghost" id="hero-contact-btn">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-portrait-wrap">
+        <div class="hero-portrait-frame">
+          <img src="om photo no bg.png" alt="Om — Software Engineer" class="hero-portrait" />
+          <div class="portrait-grain"></div>
+        </div>
+        <div class="portrait-badge mono">Available for hire</div>
+        <div class="portrait-line-v"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint mono">scroll_down ↓</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section id="marquee-section" aria-label="Hackathon wins">
+    <div class="marquee-track">
+      <div class="marquee-inner" id="marquee-inner">
+        <span class="marquee-item">🏆 HackBengaluru 2024 — 1st Place</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🥇 Smart India Hackathon — Winner</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🏆 GFG HackFest — Best Full-Stack</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🎖 Devfolio Build 2024 — Top 10</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🏅 MLH Local Hack Day — Winner</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🏆 HackBengaluru 2024 — 1st Place</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🥇 Smart India Hackathon — Winner</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🏆 GFG HackFest — Best Full-Stack</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🎖 Devfolio Build 2024 — Top 10</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">🏅 MLH Local Hack Day — Winner</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label mono">// 01 — about</div>
+    <div class="about-grid">
+      <div class="about-statement">
+        <h2 class="about-heading">I turn coffee &amp; commits into <em>products people use.</em></h2>
+        <p class="about-body">Final-year CS undergrad at Presidency University, Bengaluru. I build full-stack systems that are fast, scalable, and actually shipped — not just demo-ware. From cloud-native backends to pixel-perfect UIs.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">5+</span><span class="stat-label mono">Hackathons Won</span></div>
+          <div class="stat"><span class="stat-num">12+</span><span class="stat-label mono">Projects Shipped</span></div>
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label mono">Years Building</span></div>
+        </div>
+      </div>
+      <div class="about-terminal">
+        <div class="terminal-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title mono">om@dev:~</span>
+        </div>
+        <div class="terminal-body mono" id="terminal-body">
+          <div class="t-line"><span class="t-prompt">$</span> whoami</div>
+          <div class="t-line t-out">Om — Full-Stack Engineer</div>
+          <div class="t-line"><span class="t-prompt">$</span> cat skills.json</div>
+          <div class="t-line t-out">{</div>
+          <div class="t-line t-out">&nbsp;&nbsp;"frontend": ["React", "Next.js", "TypeScript"],</div>
+          <div class="t-line t-out">&nbsp;&nbsp;"backend": ["Node.js", "Express", "Python"],</div>
+          <div class="t-line t-out">&nbsp;&nbsp;"cloud": ["Firebase", "GCP", "Docker"],</div>
+          <div class="t-line t-out">&nbsp;&nbsp;"db": ["Firestore", "PostgreSQL", "Redis"]</div>
+          <div class="t-line t-out">}</div>
+          <div class="t-line"><span class="t-prompt">$</span> echo $STATUS</div>
+          <div class="t-line t-out t-green">open_to_work=true</div>
+          <div class="t-line t-cursor"><span class="t-prompt">$</span> <span class="blink">█</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS — BENTO -->
+  <section id="projects">
+    <div class="section-label mono">// 02 — projects</div>
+    <h2 class="section-heading">Selected Work</h2>
+    <div class="bento-grid">
+
+      <!-- Large featured card -->
+      <div class="bento-card bento-large" id="proj-collab" tabindex="0">
+        <div class="bento-card-bg"></div>
+        <div class="bento-tag mono">Featured · React · Firebase</div>
+        <h3 class="bento-title">CollabSync</h3>
+        <p class="bento-desc">Real-time collaborative code editor with live cursors, presence indicators, and AI-assisted code review. Built for teams who ship fast.</p>
+        <div class="bento-tech mono">
+          <span>React</span><span>Firebase RTDB</span><span>Monaco Editor</span><span>GCP Run</span>
+        </div>
+        <div class="bento-footer">
+          <div class="bento-metric"><span class="metric-num">2.4k</span><span class="mono">users</span></div>
+          <a href="#" class="bento-link mono" aria-label="View CollabSync project">view → </a>
+        </div>
+        <div class="bento-accent-line"></div>
+      </div>
+
+      <!-- Tall card -->
+      <div class="bento-card bento-tall" id="proj-cloud" tabindex="0">
+        <div class="bento-card-bg"></div>
+        <div class="bento-tag mono">GCP · Serverless</div>
+        <h3 class="bento-title">CloudVault</h3>
+        <p class="bento-desc">End-to-end encrypted file storage with role-based access control and audit logs. Deployed on GCP with auto-scaling.</p>
+        <div class="bento-tech mono">
+          <span>GCP</span><span>Cloud Functions</span><span>Firestore</span>
+        </div>
+        <div class="bento-footer">
+          <div class="bento-metric"><span class="metric-num">50GB+</span><span class="mono">stored</span></div>
+          <a href="#" class="bento-link mono" aria-label="View CloudVault project">view → </a>
+        </div>
+        <div class="bento-accent-line"></div>
+      </div>
+
+      <!-- Small card 1 -->
+      <div class="bento-card bento-small" id="proj-ai" tabindex="0">
+        <div class="bento-card-bg"></div>
+        <div class="bento-tag mono">ML · API</div>
+        <h3 class="bento-title">SnapGrade</h3>
+        <p class="bento-desc">AI-powered exam paper grader using computer vision. Cuts grading time by 80%.</p>
+        <div class="bento-tech mono"><span>Python</span><span>GCP Vision</span><span>React</span></div>
+        <a href="#" class="bento-link mono" aria-label="View SnapGrade project">view → </a>
+        <div class="bento-accent-line"></div>
+      </div>
+
+      <!-- Small card 2 -->
+      <div class="bento-card bento-small" id="proj-auth" tabindex="0">
+        <div class="bento-card-bg"></div>
+        <div class="bento-tag mono">Auth · SDK</div>
+        <h3 class="bento-title">AuthKit</h3>
+        <p class="bento-desc">Drop-in auth SDK with Firebase, OAuth, and magic-link support. 300+ downloads.</p>
+        <div class="bento-tech mono"><span>TypeScript</span><span>Firebase Auth</span></div>
+        <a href="#" class="bento-link mono" aria-label="View AuthKit project">view → </a>
+        <div class="bento-accent-line"></div>
+      </div>
+
+      <!-- Wide card -->
+      <div class="bento-card bento-wide" id="proj-dash" tabindex="0">
+        <div class="bento-card-bg"></div>
+        <div class="bento-tag mono">Dashboard · Analytics</div>
+        <h3 class="bento-title">PulseBoard</h3>
+        <p class="bento-desc">Real-time analytics dashboard with live charts, alerting webhooks, and multi-tenant support. Processes 1M+ events/day on GCP Pub/Sub.</p>
+        <div class="bento-tech mono">
+          <span>Next.js</span><span>GCP Pub/Sub</span><span>BigQuery</span><span>Recharts</span>
+        </div>
+        <div class="bento-footer">
+          <div class="bento-metric"><span class="metric-num">1M+</span><span class="mono">events/day</span></div>
+          <a href="#" class="bento-link mono" aria-label="View PulseBoard project">view → </a>
+        </div>
+        <div class="bento-accent-line"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label mono">// 03 — skills</div>
+    <h2 class="section-heading">Tech Stack</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3 class="skill-cat-title mono">frontend</h3>
+        <div class="skill-pills">
+          <span class="pill">React</span><span class="pill">Next.js</span><span class="pill">TypeScript</span><span class="pill">Tailwind</span><span class="pill">Redux</span><span class="pill">Framer Motion</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title mono">backend</h3>
+        <div class="skill-pills">
+          <span class="pill">Node.js</span><span class="pill">Express</span><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">REST</span><span class="pill">GraphQL</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title mono">cloud &amp; infra</h3>
+        <div class="skill-pills">
+          <span class="pill active">GCP</span><span class="pill active">Firebase</span><span class="pill">Docker</span><span class="pill">Cloud Run</span><span class="pill">Pub/Sub</span><span class="pill">BigQuery</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title mono">databases</h3>
+        <div class="skill-pills">
+          <span class="pill">Firestore</span><span class="pill">PostgreSQL</span><span class="pill">Redis</span><span class="pill">MongoDB</span>
+        </div>
+      </div>
+    </div>
+    <!-- Decorative large text -->
+    <div class="skills-watermark">FULL<br/>STACK</div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label mono">// 04 — contact</div>
+    <div class="contact-inner">
+      <h2 class="contact-heading">Let's build<br/><span class="stroke-text">something.</span></h2>
+      <p class="contact-sub mono">Currently open to full-time roles & freelance projects.</p>
+      <div class="contact-links">
+        <a href="mailto:om@example.com" class="contact-link" id="contact-email">
+          <span class="mono">01.</span> om@example.com <span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-link" id="contact-github">
+          <span class="mono">02.</span> github.com/om <span class="arrow">↗</span>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-link" id="contact-linkedin">
+          <span class="mono">03.</span> linkedin.com/in/om <span class="arrow">↗</span>
+        </a>
+      </div>
+      <a href="resume.pdf" class="btn-primary btn-resume" id="resume-btn">Download Résumé ↓</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo mono">&lt;om/&gt;</span>
+      <span class="footer-copy mono">© 2024 — Designed &amp; built by Om</span>
+      <span class="footer-status mono"><span class="status-dot"></span> All systems operational</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
