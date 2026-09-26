@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 const history = [
+    { year: '2026', role: 'Asset Designer and Full Stack Developer', company: 'Deloitte India'},
     { year: '2026', role: 'Pursuing B Tech in CSE 2023-2027', company: 'Presidency University' },
     { year: '2026', role: '1st Rank in Code and Solve LeetCode Competition', company: 'Technopia-2026' },
     { year: '2026', role: 'Selected in TOP 10 Teams in AI-Hackathon', company: 'GDG' },
